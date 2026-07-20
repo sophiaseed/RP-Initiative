@@ -1,0 +1,17 @@
+## Interface: 120007
+## Title: RP Initiative
+## Notes: Roleplay Initiative Tracker
+## Author: Sophia Seed
+## Version: 0.1.0-alpha.2
+## SavedVariables: RPInitiativeDB
+
+Core/Namespace.lua
+
+Core/Constants.lua
+Core/Logger.lua
+Core/Bootstrap.lua
+
+UI/MainWindow.xml
+UI/MainWindow.lua
+
+RPInitiative.lua

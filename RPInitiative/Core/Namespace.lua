@@ -1,0 +1,3 @@
+local ADDON_NAME, namespace = ...
+
+RPI = namespace or {}
